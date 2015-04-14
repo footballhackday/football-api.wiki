@@ -1,5 +1,3 @@
-### Matches with full coverage
-
 | ID      | Match
 | --------|-----------------------
 | 1439939 | Aston Villa vs Swansea
