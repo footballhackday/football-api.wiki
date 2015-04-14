@@ -1,1 +1,1 @@
-Welcome to the football-api wiki!
+[Matches with full coverage](Matches with full coverage)
